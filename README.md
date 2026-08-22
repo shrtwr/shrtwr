@@ -36,6 +36,16 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#9](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/9) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+2. 💪 Opened PR [#9](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/9) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+3. 🎉 Merged PR [#8](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/8) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+4. 💪 Opened PR [#8](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/8) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+5. 🔒 Closed issue [#6](https://github.com/shrtwr/Curso-Git-y-GitHub/issues/6) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+6. 🎉 Merged PR [#7](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/7) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+7. 💪 Opened PR [#7](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/7) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+8. ❗ Opened issue [#6](https://github.com/shrtwr/Curso-Git-y-GitHub/issues/6) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+9. 🔒 Closed issue [#5](https://github.com/shrtwr/Curso-Git-y-GitHub/issues/5) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+10. ℹ️ Assigned issue [#5](https://github.com/shrtwr/Curso-Git-y-GitHub/issues/5) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
 <!--END_SECTION:activity-->
 
 ## Projects
