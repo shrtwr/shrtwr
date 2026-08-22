@@ -34,6 +34,11 @@
 - Data Structures & Algorithms
 - Artificial Intelligence
 
+### :zap: Recent Activity
+<!--START_SECTION:activity-->
+
+<!--END_SECTION:activity-->
+
 ## Projects
 
 I'm currently building projects to put what I learn into practice.
