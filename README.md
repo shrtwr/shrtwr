@@ -36,16 +36,16 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/shrtwr/MiCuartoRepo/pull/1) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
-2. 💪 Opened PR [#1](https://github.com/shrtwr/MiCuartoRepo/pull/1) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
-3. 🎉 Merged PR [#9](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/9) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-4. 💪 Opened PR [#9](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/9) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-5. 🎉 Merged PR [#8](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/8) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-6. 💪 Opened PR [#8](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/8) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-7. 🔒 Closed issue [#6](https://github.com/shrtwr/Curso-Git-y-GitHub/issues/6) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-8. 🎉 Merged PR [#7](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/7) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-9. 💪 Opened PR [#7](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/7) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
-10. ❗ Opened issue [#6](https://github.com/shrtwr/Curso-Git-y-GitHub/issues/6) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+1. 🎉 Merged PR [#3](https://github.com/shrtwr/MiCuartoRepo/pull/3) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
+2. 💪 Opened PR [#3](https://github.com/shrtwr/MiCuartoRepo/pull/3) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
+3. 🎉 Merged PR [#2](https://github.com/shrtwr/MiCuartoRepo/pull/2) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
+4. 💪 Opened PR [#2](https://github.com/shrtwr/MiCuartoRepo/pull/2) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
+5. 🎉 Merged PR [#1](https://github.com/shrtwr/MiCuartoRepo/pull/1) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
+6. 💪 Opened PR [#1](https://github.com/shrtwr/MiCuartoRepo/pull/1) in [shrtwr/MiCuartoRepo](https://github.com/shrtwr/MiCuartoRepo)
+7. 🎉 Merged PR [#9](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/9) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+8. 💪 Opened PR [#9](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/9) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+9. 🎉 Merged PR [#8](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/8) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
+10. 💪 Opened PR [#8](https://github.com/shrtwr/Curso-Git-y-GitHub/pull/8) in [shrtwr/Curso-Git-y-GitHub](https://github.com/shrtwr/Curso-Git-y-GitHub)
 <!--END_SECTION:activity-->
 
 ## Projects
